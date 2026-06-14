@@ -1,4 +1,6 @@
 # 📚 SmartShelf — Book Recommendation System
+Live Demo:
+https://smartshelf-hqnaorb8wgka4fbjvbfwpa.streamlit.app/
 
 **ML-powered book recommender built with TF-IDF + Cosine Similarity**
 
