@@ -1,0 +1,5 @@
+*.pkl
+.conda/
+.streamlit/
+similarity_matrix.pkl
+.ipynb_checkpoints/
