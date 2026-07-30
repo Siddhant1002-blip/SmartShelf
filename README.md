@@ -9,7 +9,7 @@ Team: Naushika Faridi & Siddhant Bhatt
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 SmartShelf/
@@ -30,7 +30,7 @@ SmartShelf/
 
 ---
 
-## ⚙️ Setup — Step by Step
+##  Setup — Step by Step
 
 ### Step 1 — Copy your dataset
 Copy your `books.csv` (or `books__3_.csv`) into the **SmartShelf** folder.
@@ -51,7 +51,7 @@ The app will open automatically at **http://localhost:8501** 🎉
 
 ---
 
-## 🚀 Deploy to Streamlit Cloud (Free!)
+##  Deploy to Streamlit Cloud (Free!)
 
 This is the easiest way to deploy — takes about 5 minutes!
 
@@ -72,9 +72,9 @@ git push -u origin main
 4. Select your repository → `app.py` → Click **Deploy**
 
 That's it! Your app gets a public URL like:
-`https://your-app.streamlit.app` 🌐
+`https://your-app.streamlit.app` 
 
-### ⚠️ Important for deployment
+###  Important for deployment
 Since `similarity_matrix.pkl` is very large (~400MB), you have two options:
 
 **Option A (Recommended):** Let the app rebuild it on first run.
